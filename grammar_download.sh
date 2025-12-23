@@ -1,0 +1,1 @@
+curl -o Ptx.g4 https://raw.githubusercontent.com/antlr/grammars-v4/master/asm/ptx/ptx-isa-2.1/Ptx.g4
